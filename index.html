@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER-PART -->
+        <header class="header-card">
+            <div class="header-left">
+                <h1>Expense Tracker</h1>
+                <p id="date"></p>
+            </div>
+
+            <div class="header-stats">
+                <div>
+                    <small>Total Balance</small>
+                    <strong id="balance">₹0</strong>
+                </div>
+                <div class="income">
+                    <small>Income</small>
+                    <strong id="income">₹0</strong>
+                </div>
+                <div class="expense">
+                    <small>Expense</small>
+                    <strong id="expense">₹0</strong>
+                </div>
+            </div>
+        </header>
+
+        <!-- MAIN CONTENT-SECTION -->
+        <main class="main">
+
+            <!-- ADD TRANSACTION -->
+            <div class="card">
+                <h3>Add Transaction</h3>
+                <form id="transaction-form">
+                    <input type="text" id="title" placeholder="Transaction title" required>
+                    <input type="number" id="amount" placeholder="Amount (₹)" required>
+                    <select id="type">
+                        <option value="income">Income</option>
+                        <option value="expense">Expense</option>
+                    </select>
+                    <button type="submit">Add Transaction</button>
+                </form>
+            </div>
+
+            <!-- TRANSACTIONS -->
+            <div class="card">
+                <div class="transactions-header">
+                    <h3>Transactions</h3>
+                    <select id="filter">
+                        <option value="all">All</option>
+                        <option value="24h">Last 24 Hours</option>
+                        <option value="7d">Last 7 Days</option>
+                        <option value="30d">Last 30 Days</option>
+                    </select>
+                </div>
+
+                <div id="transactions"></div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
